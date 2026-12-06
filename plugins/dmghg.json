@@ -1,0 +1,14 @@
+{
+  "api": "1",
+  "version": "1.0.4",
+  "name": "动漫共和国(应该只是个蹭热度的网站)",
+  "iconUrl": "https://dmghg1.com/upload/mxprocms/20260122-1/f24134dbcd82032b474c2915663c698a.jpg",
+  "baseUrl": "https://dmghg1.com/",
+  "searchUrl": "https://dmghg1.com/index.php/vod/search.html?wd={keyword}",
+  "searchList": "//div[@class='module-main module-page'] /div[1] /div",
+  "searchName": "/div[2] /div[1] //strong",
+  "searchLink": "/a",
+  "lineNames": "//div[@class='module-tab-items-box hisSwiper'] /div /span",
+  "lineList": "//div[@class='module-play-list']",
+  "episode": "//a"
+}
