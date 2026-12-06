@@ -5,10 +5,12 @@ on:
     paths:
       - 'plugins/*.json'
       - 'plugins/script/**'
+      - '.github/workflows/plugins-workflow.yml'
   pull_request:
     paths:
       - 'plugins/*.json'
       - 'plugins/script/**'
+      - '.github/workflows/plugins-workflow.yml'
   workflow_dispatch:
 
 jobs:
@@ -28,24 +30,45 @@ jobs:
         with:
           sdk: stable
 
-      - name: Get changed JSON files
+      - name: Get changed JSON files for pull request
+        if: ${{ github.event_name == 'pull_request' }}
         id: changed-files
         uses: tj-actions/changed-files@v47
         with:
           files: |
             plugins/*.json
 
+      - name: Get plugin changes since last index update
+        if: ${{ github.event_name != 'pull_request' }}
+        id: pending-files
+        shell: bash
+        run: |
+          # Failed runs leave no index commit, so their changes stay pending.
+          base=$(git log -1 --format=%H --fixed-strings \
+            --grep='chore: auto-update index.json [skip index]' HEAD -- plugins/index.json)
+          if [ -z "$base" ]; then
+            base=$(git hash-object -w -t tree --stdin </dev/null)
+          fi
+
+          plugin_paths=(':(glob)plugins/*.json' ':(exclude)plugins/index.json')
+          changed=$(git -c core.quotePath=false diff --no-renames --name-only \
+            --diff-filter=AMT "$base" HEAD -- "${plugin_paths[@]}" | paste -sd ' ' -)
+          deleted=$(git -c core.quotePath=false diff --no-renames --name-only \
+            --diff-filter=D "$base" HEAD -- "${plugin_paths[@]}" | paste -sd ' ' -)
+
+          printf 'changed=%s\ndeleted=%s\n' "$changed" "$deleted" >> "$GITHUB_OUTPUT"
+
       - name: Validate plugin JSON
         env:
-          PLUGIN_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
-          PLUGIN_DELETED_FILES: ${{ steps.changed-files.outputs.deleted_files }}
+          PLUGIN_CHANGED_FILES: ${{ steps.pending-files.outputs.changed || steps.changed-files.outputs.all_changed_files }}
+          PLUGIN_DELETED_FILES: ${{ steps.pending-files.outputs.deleted || steps.changed-files.outputs.deleted_files }}
         run: dart plugins/script/validate_plugins.dart
 
       - name: Update plugins/index.json
         if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && !contains(github.event.head_commit.message, '[skip index]')) }}
         env:
-          PLUGIN_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
-          PLUGIN_DELETED_FILES: ${{ steps.changed-files.outputs.deleted_files }}
+          PLUGIN_CHANGED_FILES: ${{ steps.pending-files.outputs.changed }}
+          PLUGIN_DELETED_FILES: ${{ steps.pending-files.outputs.deleted }}
         run: dart plugins/script/update_index.dart
 
       - name: Commit updated index.json
