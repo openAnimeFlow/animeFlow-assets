@@ -81,11 +81,11 @@
   },
   {
     "name": "路慢慢动漫",
-    "version": "1.0.0",
-    "icon": "https://www.lmm85.com/template/jable/statics/icon/favicon-32x32.png",
+    "version": "1.0.1",
+    "icon": "https://www.lmm21.com/template/jable/statics/icon/favicon-32x32.png",
     "path": "lmm.json",
-    "updateTime": "1793622049240",
-    "api": "3"
+    "updateTime": "1796557101428",
+    "api": "1"
   },
   {
     "name": "月之祠",
@@ -118,5 +118,13 @@
     "path": "huazidm.json",
     "updateTime": "1796556938948",
     "api": "2"
+  },
+  {
+    "name": "动漫共和国(应该只是个蹭热度的网站)",
+    "version": "1.0.4",
+    "icon": "https://dmghg1.com/upload/mxprocms/20260122-1/f24134dbcd82032b474c2915663c698a.jpg",
+    "path": "dmghg.json",
+    "updateTime": "1796557101428",
+    "api": "1"
   }
 ]
