@@ -3,6 +3,7 @@
   "version": "1.0",
   "name": "花子动漫",
   "baseUrl": "https://www.huazidm.com",
+  "iconUrl": "",
   "searchMode": "api",
   "chapterMode": "api",
   "searchApiConfig": {
