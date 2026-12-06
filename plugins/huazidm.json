@@ -1,9 +1,16 @@
 {
   "api": "2",
-  "version": "1.0",
+  "version": "1.0.0",
   "name": "花子动漫",
   "baseUrl": "https://www.huazidm.com",
   "iconUrl": "",
+  "searchUrl": "",
+  "searchList": "",
+  "searchName": "",
+  "searchLink": "",
+  "lineNames": "",
+  "lineList": "",
+  "episode": "",
   "searchMode": "api",
   "chapterMode": "api",
   "searchApiConfig": {
