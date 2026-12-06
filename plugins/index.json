@@ -110,5 +110,13 @@
     "path": "anime7.json",
     "updateTime": "1793631000885",
     "api": "1"
+  },
+  {
+    "name": "花子动漫",
+    "version": "1.0.0",
+    "icon": "",
+    "path": "huazidm.json",
+    "updateTime": "1796556938948",
+    "api": "2"
   }
 ]
