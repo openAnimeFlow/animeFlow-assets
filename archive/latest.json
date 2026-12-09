@@ -1,67 +1,67 @@
 {
-  "source_updated_at": "2026-12-01T21:04:50Z",
-  "source_digest": "sha256:cd6ba0de0589d6362e48ac28dca825f929911abab59e65aeb610d333ed589483",
-  "source_name": "dump-2026-12-01.210431Z.zip",
-  "dump_name": "dump-2026-12-01.210431Z",
-  "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-subject.jsonlines",
-  "name": "dump-2026-12-01.210431Z-subject.jsonlines",
+  "source_updated_at": "2026-12-08T21:03:52Z",
+  "source_digest": "sha256:14ab1b09d039aa5c5d2274c6ace8c94c4c6f51b210e76d8ae863c7a7cb5d5eb0",
+  "source_name": "dump-2026-12-08.210335Z.zip",
+  "dump_name": "dump-2026-12-08.210335Z",
+  "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-subject.jsonlines",
+  "name": "dump-2026-12-08.210335Z-subject.jsonlines",
   "content_type": "application/octet-stream",
-  "size": 65353463,
+  "size": 65616612,
   "assets": [
     {
-      "name": "dump-2026-12-01.210431Z-character.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-character.jsonlines",
-      "size": 165954957,
+      "name": "dump-2026-12-08.210335Z-character.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-character.jsonlines",
+      "size": 166230982,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-episode.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-episode.jsonlines",
-      "size": 96792315,
+      "name": "dump-2026-12-08.210335Z-episode.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-episode.jsonlines",
+      "size": 97457544,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-person-characters.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-person-characters.jsonlines",
-      "size": 24544361,
+      "name": "dump-2026-12-08.210335Z-person-characters.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-person-characters.jsonlines",
+      "size": 24603099,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-person-relations.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-person-relations.jsonlines",
-      "size": 16196590,
+      "name": "dump-2026-12-08.210335Z-person-relations.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-person-relations.jsonlines",
+      "size": 16363872,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-person.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-person.jsonlines",
-      "size": 74864250,
+      "name": "dump-2026-12-08.210335Z-person.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-person.jsonlines",
+      "size": 75111051,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-subject-characters.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-subject-characters.jsonlines",
-      "size": 28493559,
+      "name": "dump-2026-12-08.210335Z-subject-characters.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-subject-characters.jsonlines",
+      "size": 28552076,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-subject-persons.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-subject-persons.jsonlines",
-      "size": 77246887,
+      "name": "dump-2026-12-08.210335Z-subject-persons.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-subject-persons.jsonlines",
+      "size": 77533060,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-subject-relations.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-subject-relations.jsonlines",
-      "size": 6728028,
+      "name": "dump-2026-12-08.210335Z-subject-relations.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-subject-relations.jsonlines",
+      "size": 6753711,
       "content_type": "application/octet-stream"
     },
     {
-      "name": "dump-2026-12-01.210431Z-subject.jsonlines",
-      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-01.210431Z-subject.jsonlines",
-      "size": 65353463,
+      "name": "dump-2026-12-08.210335Z-subject.jsonlines",
+      "browser_download_url": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/bangumi-anime-subject/dump-2026-12-08.210335Z-subject.jsonlines",
+      "size": 65616612,
       "content_type": "application/octet-stream"
     }
   ],
-  "updated_at": "2026-12-02T17:08:40.400035Z"
+  "updated_at": "2026-12-09T06:17:09.607195Z"
 }
