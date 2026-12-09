@@ -25,5 +25,14 @@
     "preview": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/Ma-Shan-Zheng/MaShanZheng-preview.ttf",
     "font": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/Ma-Shan-Zheng/MaShanZheng.ttf",
     "size": 5858048
+  },
+  {
+    "id": "xcjxs",
+    "name": "香萃积雪宋",
+    "family": "xcjxs",
+    "author": "香萃积雪宋",
+    "preview": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/xcjxs/香萃积雪宋-preview.ttf",
+    "font": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/xcjxs/香萃积雪宋.ttf",
+    "size": 14514268
   }
 ]
