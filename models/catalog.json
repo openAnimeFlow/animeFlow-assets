@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "assetName": "deepghs-face-detect-v1.4-n_float32.tflite",
+      "apiVersion": 1,
+      "displayName": {
+        "zh": "动漫人物脸部检测",
+        "zh-Hans": "动漫人物脸部检测",
+        "zh-Hant": "動漫角色臉部偵測",
+        "en": "Anime Face Detection"
+      },
+      "description": {
+        "zh": "检测动漫角色的脸部，让经过脸部的弹幕渐隐。",
+        "zh-Hans": "检测动漫角色的脸部，让经过脸部的弹幕渐隐。",
+        "zh-Hant": "偵測動漫角色的臉部，讓經過臉部的彈幕漸隱。",
+        "en": "Detects anime faces so danmaku fades as it passes over them."
+      },
+      "task": "face_detection"
+    },
+    {
+      "assetName": "person_detect_v1.1_n_float32.tflite",
+      "apiVersion": 1,
+      "displayName": {
+        "zh": "动漫人物全身检测",
+        "zh-Hans": "动漫人物全身检测",
+        "zh-Hant": "動漫角色全身偵測",
+        "en": "Anime Character Detection"
+      },
+      "description": {
+        "zh": "检测画面中人物的位置，让弹幕在人物所在区域渐隐。",
+        "zh-Hans": "检测画面中人物的位置，让弹幕在人物所在区域渐隐。",
+        "zh-Hant": "偵測畫面中角色的位置，讓彈幕在角色所在的區域漸隱。",
+        "en": "Detects anime characters so danmaku fades over the area they occupy."
+      },
+      "task": "person_detection"
+    }
+  ]
+}
