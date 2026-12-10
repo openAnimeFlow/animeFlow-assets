@@ -5,10 +5,10 @@
       "assetName": "deepghs-face-detect-v1.4-n_float32.tflite",
       "apiVersion": 1,
       "displayName": {
-        "zh": "动漫人物脸部检测",
-        "zh-Hans": "动漫人物脸部检测",
-        "zh-Hant": "動漫角色臉部偵測",
-        "en": "Anime Face Detection"
+        "zh": "人物脸部检测",
+        "zh-Hans": "人物脸部检测",
+        "zh-Hant": "角色臉部偵測",
+        "en": "Face Detection"
       },
       "task": "face_detection"
     },
@@ -16,10 +16,10 @@
       "assetName": "person_detect_v1.1_n_float32.tflite",
       "apiVersion": 1,
       "displayName": {
-        "zh": "动漫人物全身检测",
-        "zh-Hans": "动漫人物全身检测",
-        "zh-Hant": "動漫角色全身偵測",
-        "en": "Anime Character Detection"
+        "zh": "人物全身检测",
+        "zh-Hans": "人物全身检测",
+        "zh-Hant": "角色全身偵測",
+        "en": "Character Detection"
       },
       "task": "person_detection"
     }
