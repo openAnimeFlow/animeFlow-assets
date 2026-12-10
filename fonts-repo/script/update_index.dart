@@ -1,4 +1,4 @@
-// 扫描 fonts-repo/fonts 下各字体目录，根据 meta.json 与 .ttf 文件生成 index.json。
+// 扫描 fonts-repo/fonts 下各字体目录，根据 meta.json 和字体文件生成 index.json。
 //
 // 运行：dart fonts-repo/script/update_index.dart
 
@@ -7,6 +7,7 @@ import 'dart:io';
 
 const _rawBaseUrl =
     'https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo';
+final _fontExtension = RegExp(r'\.(ttf|otf|ttc)$', caseSensitive: false);
 
 void main() {
   // 1. 定位 fonts-repo 根目录、fonts 目录与输出的 index.json
@@ -53,26 +54,26 @@ void main() {
       continue;
     }
 
-    // 4. 收集目录内所有 .ttf 文件
-    final ttfFiles = entity
+    // 4. 收集目录内所有受支持的字体文件
+    final fontFiles = entity
         .listSync()
         .whereType<File>()
-        .where((f) => _basename(f.path).toLowerCase().endsWith('.ttf'))
+        .where((file) => _fontExtension.hasMatch(_basename(file.path)))
         .toList();
 
-    if (ttfFiles.isEmpty) {
-      stderr.writeln('Skip $folderName: no .ttf files');
+    if (fontFiles.isEmpty) {
+      stderr.writeln('Skip $folderName: no .ttf, .otf, or .ttc files');
       hadError = true;
       continue;
     }
 
-    // 5. 区分预览字体（*-preview.ttf）与主字体文件
+    // 5. 区分带 -preview 后缀的预览字体与主字体文件
     File? previewFile;
     final fontCandidates = <File>[];
 
-    for (final file in ttfFiles) {
-      final baseName = _basename(file.path);
-      if (baseName.toLowerCase().endsWith('-preview.ttf')) {
+    for (final file in fontFiles) {
+      final fontName = _basename(file.path).replaceFirst(_fontExtension, '');
+      if (fontName.toLowerCase().endsWith('-preview')) {
         previewFile = file;
       } else {
         fontCandidates.add(file);
@@ -80,7 +81,7 @@ void main() {
     }
 
     if (fontCandidates.isEmpty) {
-      stderr.writeln('Skip $folderName: no main font .ttf (only preview?)');
+      stderr.writeln('Skip $folderName: no main font (only preview?)');
       hadError = true;
       continue;
     }
@@ -98,7 +99,7 @@ void main() {
     final fontFile = fontCandidates.first;
 
     if (previewFile == null) {
-      stderr.writeln('Warning $folderName: no *-preview.ttf found');
+      stderr.writeln('Warning $folderName: no supported -preview font found');
     }
 
     // 6. 组装索引条目

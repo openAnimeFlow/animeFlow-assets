@@ -9,6 +9,15 @@
     "size": 11065984
   },
   {
+    "id": "CJKMono-Regular",
+    "name": "CJKMono-Regular",
+    "family": "CJKMono-Regular",
+    "author": "CJKMono-Regular",
+    "preview": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/cjkm/CJKMono-Regular-preview.ttf",
+    "font": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/cjkm/CJKMono-Regular.ttf",
+    "size": 23420884
+  },
+  {
     "id": "JingNanYuanTi",
     "name": "荆南圆体",
     "family": "JingNanYuanTi",
@@ -27,6 +36,24 @@
     "size": 5858048
   },
   {
+    "id": "dyzg",
+    "name": "斗鱼追光体",
+    "family": "dyzg",
+    "author": "斗鱼追光体",
+    "preview": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/dyzg/斗鱼追光体-preview.ttf",
+    "font": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/dyzg/斗鱼追光体.otf",
+    "size": 4986500
+  },
+  {
+    "id": "mkm",
+    "name": "猫啃什锦黑",
+    "family": "mkm",
+    "author": "猫啃什锦黑",
+    "preview": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/mkm/猫啃什锦黑-preview.ttf",
+    "font": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/mkm/猫啃什锦黑.ttf",
+    "size": 12302296
+  },
+  {
     "id": "xcjxs",
     "name": "香萃积雪宋",
     "family": "xcjxs",
@@ -34,5 +61,14 @@
     "preview": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/xcjxs/香萃积雪宋-preview.ttf",
     "font": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/xcjxs/香萃积雪宋.ttf",
     "size": 14514268
+  },
+  {
+    "id": "xdks",
+    "name": "玄冬楷书",
+    "family": "xdks",
+    "author": "玄冬楷书",
+    "preview": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/xdks/玄冬楷书-preview.ttf",
+    "font": "https://raw.githubusercontent.com/openAnimeFlow/animeFlow-assets/main/fonts-repo/fonts/xdks/玄冬楷书.ttf",
+    "size": 5897824
   }
 ]
