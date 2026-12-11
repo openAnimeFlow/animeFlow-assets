@@ -28,6 +28,20 @@
         "zh-Hant": "角色全身偵測",
         "en": "Character Detection"
       }
+    },
+    {
+      "assetName": "head_detect_v1.6_n_yv11_float32.tflite",
+      "apiVersion": 1,
+      "task": "head_detection",
+      "size": 11901632,
+      "digest": "sha256:cc9dadb1293a452a4506fe7da25237ea7b1ca76fe4ba4258ab3529a22afc47b3",
+      "downloadUrl": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/models/head_detect_v1.6_n_yv11_float32.tflite",
+      "displayName": {
+        "zh": "人物头部检测",
+        "zh-Hans": "人物头部检测",
+        "zh-Hant": "角色頭部偵測",
+        "en": "Head Detection"
+      }
     }
   ]
 }
