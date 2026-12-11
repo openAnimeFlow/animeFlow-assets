@@ -4,24 +4,30 @@
     {
       "assetName": "deepghs-face-detect-v1.4-n_float32.tflite",
       "apiVersion": 1,
+      "task": "face_detection",
+      "size": 12191060,
+      "digest": "sha256:a18a6de3db567e7bc9878cdff8807974ee04c39916f262740a337460cf4a9ab2",
+      "downloadUrl": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/models/deepghs-face-detect-v1.4-n_float32.tflite",
       "displayName": {
         "zh": "人物脸部检测",
         "zh-Hans": "人物脸部检测",
         "zh-Hant": "角色臉部偵測",
         "en": "Face Detection"
-      },
-      "task": "face_detection"
+      }
     },
     {
       "assetName": "person_detect_v1.1_n_float32.tflite",
       "apiVersion": 1,
+      "task": "person_detection",
+      "size": 12180140,
+      "digest": "sha256:d2ce9b9ecfb8995f644a062fc5eff85d83a66ab7044bcc54956c6d5ac7005409",
+      "downloadUrl": "https://github.com/openAnimeFlow/animeFlow-assets/releases/download/models/person_detect_v1.1_n_float32.tflite",
       "displayName": {
         "zh": "人物全身检测",
         "zh-Hans": "人物全身检测",
         "zh-Hant": "角色全身偵測",
         "en": "Character Detection"
-      },
-      "task": "person_detection"
+      }
     }
   ]
 }
