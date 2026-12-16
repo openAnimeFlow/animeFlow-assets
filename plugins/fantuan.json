@@ -1,0 +1,14 @@
+{
+  "api": "1",
+  "version": "1.0.0",
+  "name": "Fantuan",
+  "iconUrl": "https://acgfta.com/static/icon/acgfantuan-icon-72.png",
+  "baseUrl": "https://acgfta.com/",
+  "searchUrl": "https://acgfta.com/anime/search?q={keyword}",
+  "searchList": "//div[contains(@class,'ft-poster')]",
+  "searchName": "//a",
+  "searchLink": "//a",
+  "lineNames": "//ul[contains(@class,'ft-line-tabs')]//button[contains(@class,'ft-line-tab')]",
+  "lineList": "//div[contains(@class,'ft-ep-pane')]",
+  "episode": "//a"
+}
