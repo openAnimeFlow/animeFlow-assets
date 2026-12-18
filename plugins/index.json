@@ -136,11 +136,19 @@
     "api": "3"
   },
   {
-    "name": "扎口动漫",
+    "name": "次元城",
     "version": "1.1.0",
-    "icon": "https://zakoway.com/android-chrome-192x192.png",
-    "path": "zakoway.json",
-    "updateTime": "1797619862981",
+    "icon": "https://www.cycani.org/favicon.ico",
+    "path": "cyc.json",
+    "updateTime": "1797621221685",
+    "api": "2"
+  },
+  {
+    "name": "milimili",
+    "version": "1.0.0",
+    "icon": "https://milimili.moe/brand/favicon-128.png",
+    "path": "milimili.json",
+    "updateTime": "1797621221685",
     "api": "2"
   }
 ]
