@@ -104,14 +104,6 @@
     "api": "1"
   },
   {
-    "name": "花子动漫",
-    "version": "1.0.0",
-    "icon": "",
-    "path": "huazidm.json",
-    "updateTime": "1796556938948",
-    "api": "2"
-  },
-  {
     "name": "动漫共和国(应该只是个蹭热度的网站)",
     "version": "1.0.4",
     "icon": "https://dmghg1.com/upload/mxprocms/20260122-1/f24134dbcd82032b474c2915663c698a.jpg",
@@ -126,5 +118,29 @@
     "path": "fantuan.json",
     "updateTime": "1797443776676",
     "api": "1"
+  },
+  {
+    "name": "大米星球",
+    "version": "1.0.0",
+    "icon": "https://vpic.cms.qq.com/nj_vpic/3272248629/1738572385393158887/112429678912224247",
+    "path": "dmxq.json",
+    "updateTime": "1797619862981",
+    "api": "1"
+  },
+  {
+    "name": "NeoSekai",
+    "version": "1.0.0",
+    "icon": "https://wsrv.nl/?url=https%3A%2F%2Fneosek.ai%2Ficon.svg&output=png&w=128&h=128&fit=contain&bg=transparent",
+    "path": "neosek.json",
+    "updateTime": "1797619862981",
+    "api": "3"
+  },
+  {
+    "name": "扎口动漫",
+    "version": "1.1.0",
+    "icon": "https://zakoway.com/android-chrome-192x192.png",
+    "path": "zakoway.json",
+    "updateTime": "1797619862981",
+    "api": "2"
   }
 ]
