@@ -104,14 +104,6 @@
     "api": "1"
   },
   {
-    "name": "anime7",
-    "version": "1.0.0",
-    "icon": "https://ani7.b-cdn.net/upload/logo/icon.png",
-    "path": "anime7.json",
-    "updateTime": "1793631000885",
-    "api": "1"
-  },
-  {
     "name": "花子动漫",
     "version": "1.0.0",
     "icon": "",
@@ -125,6 +117,14 @@
     "icon": "https://dmghg1.com/upload/mxprocms/20260122-1/f24134dbcd82032b474c2915663c698a.jpg",
     "path": "dmghg.json",
     "updateTime": "1796557101428",
+    "api": "1"
+  },
+  {
+    "name": "Fantuan",
+    "version": "1.0.0",
+    "icon": "https://acgfta.com/static/icon/acgfantuan-icon-72.png",
+    "path": "fantuan.json",
+    "updateTime": "1797443776676",
     "api": "1"
   }
 ]
