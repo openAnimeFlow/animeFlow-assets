@@ -11,20 +11,23 @@ import 'dart:io';
 
 void main() {
   final pluginsDir = File(Platform.script.toFilePath()).parent.parent;
-  final indexFile = File('${pluginsDir.path}${Platform.pathSeparator}index.json');
+  final indexFile = File(
+    '${pluginsDir.path}${Platform.pathSeparator}index.json',
+  );
 
   final changed = _pathsFromEnv('PLUGIN_CHANGED_FILES');
   final deleted = _pathsFromEnv('PLUGIN_DELETED_FILES');
 
-  if (changed.isEmpty && deleted.isEmpty) {
+  final indexExists = indexFile.existsSync();
+  if (!indexExists && changed.isEmpty && deleted.isEmpty) {
     stdout.writeln('No plugin JSON files changed, skipping index.json update');
     return;
   }
 
-  final indexExists = indexFile.existsSync();
   List<dynamic> index;
+  final originalContent = indexExists ? indexFile.readAsStringSync() : null;
   if (indexExists) {
-    index = jsonDecode(indexFile.readAsStringSync()) as List<dynamic>;
+    index = jsonDecode(originalContent!) as List<dynamic>;
   } else {
     index = [];
     stdout.writeln('Created empty ${indexFile.path}');
@@ -46,12 +49,15 @@ void main() {
 
   final updateTime = '${DateTime.now().millisecondsSinceEpoch}';
   var updated = 0;
+  final updatedEntries = <Map<String, dynamic>>[];
 
   for (final file in changed) {
     if (_isIndexJson(file) || !_isPluginJsonPath(file)) continue;
 
     if (!File(file).existsSync()) {
-      stdout.writeln('File $file does not exist (deleted), already handled for index');
+      stdout.writeln(
+        'File $file does not exist (deleted), already handled for index',
+      );
       continue;
     }
 
@@ -81,27 +87,37 @@ void main() {
       if (api.isNotEmpty) 'api': api,
     };
 
-    final idx = index.indexWhere(
+    final existed = index.any(
       (e) => e is Map && (e['path'] as String? ?? '') == path,
     );
-
-    if (idx >= 0) {
+    if (existed) {
       stdout.writeln('   Updating existing entry for $path');
-      index[idx] = entry;
     } else {
       stdout.writeln('   Adding new entry for $path');
-      index.add(entry);
     }
+    index.removeWhere((e) => e is Map && (e['path'] as String? ?? '') == path);
+    updatedEntries.removeWhere((entry) => entry['path'] == path);
+    updatedEntries.add(entry);
     updated++;
     stdout.writeln('');
   }
 
+  // 新条目先放顶部，再统一按 updateTime 倒序；同一时间戳保持原顺序。
+  index = _sortByUpdateTimeDescending([...updatedEntries, ...index]);
+
   final content = '${const JsonEncoder.withIndent('  ').convert(index)}\n';
   if (indexExists) {
-    indexFile.writeAsStringSync(content);
-    stdout.writeln(
-      'Updated index.json ($updated plugin(s) changed, $removed removed)',
-    );
+    if (originalContent == content) {
+      stdout.writeln(
+        'index.json is already up to date '
+        '($updated plugin(s) changed, $removed removed)',
+      );
+    } else {
+      indexFile.writeAsStringSync(content);
+      stdout.writeln(
+        'Updated index.json ($updated plugin(s) changed, $removed removed)',
+      );
+    }
   } else {
     indexFile.createSync(recursive: true);
     indexFile.writeAsStringSync(content);
@@ -109,6 +125,26 @@ void main() {
       'Created ${indexFile.path} ($updated plugin(s), $removed removed)',
     );
   }
+}
+
+List<dynamic> _sortByUpdateTimeDescending(List<dynamic> entries) {
+  final originalOrder = <dynamic, int>{};
+  for (var i = 0; i < entries.length; i++) {
+    originalOrder[entries[i]] = i;
+  }
+
+  final sorted = [...entries];
+  sorted.sort((a, b) {
+    final timeComparison = _updateTime(b).compareTo(_updateTime(a));
+    if (timeComparison != 0) return timeComparison;
+    return (originalOrder[a] ?? 0).compareTo(originalOrder[b] ?? 0);
+  });
+  return sorted;
+}
+
+int _updateTime(dynamic entry) {
+  if (entry is! Map) return -1;
+  return int.tryParse(entry['updateTime']?.toString() ?? '') ?? -1;
 }
 
 List<String> _pathsFromEnv(String key) {

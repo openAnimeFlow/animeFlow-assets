@@ -1,10 +1,74 @@
 [
   {
-    "name": "七色动漫",
+    "name": "次元城",
+    "version": "1.1.0",
+    "icon": "https://www.cycani.org/favicon.ico",
+    "path": "cyc.json",
+    "updateTime": "1797621221685",
+    "api": "2"
+  },
+  {
+    "name": "milimili",
+    "version": "1.0.0",
+    "icon": "https://milimili.moe/brand/favicon-128.png",
+    "path": "milimili.json",
+    "updateTime": "1797621221685",
+    "api": "2"
+  },
+  {
+    "name": "大米星球",
+    "version": "1.0.0",
+    "icon": "https://vpic.cms.qq.com/nj_vpic/3272248629/1738572385393158887/112429678912224247",
+    "path": "dmxq.json",
+    "updateTime": "1797619862981",
+    "api": "1"
+  },
+  {
+    "name": "NeoSekai",
+    "version": "1.0.0",
+    "icon": "https://wsrv.nl/?url=https%3A%2F%2Fneosek.ai%2Ficon.svg&output=png&w=128&h=128&fit=contain&bg=transparent",
+    "path": "neosek.json",
+    "updateTime": "1797619862981",
+    "api": "3"
+  },
+  {
+    "name": "Fantuan",
+    "version": "1.0.0",
+    "icon": "https://acgfta.com/static/icon/acgfantuan-icon-72.png",
+    "path": "fantuan.json",
+    "updateTime": "1797443776676",
+    "api": "1"
+  },
+  {
+    "name": "路慢慢动漫",
+    "version": "1.0.1",
+    "icon": "https://www.lmm21.com/template/jable/statics/icon/favicon-32x32.png",
+    "path": "lmm.json",
+    "updateTime": "1796557101428",
+    "api": "1"
+  },
+  {
+    "name": "动漫共和国(应该只是个蹭热度的网站)",
     "version": "1.0.4",
-    "icon": "https://www.7sefun.top//pc/img/favicon.ico",
-    "path": "7sefun.json",
-    "updateTime": "1791033941970",
+    "icon": "https://dmghg1.com/upload/mxprocms/20260122-1/f24134dbcd82032b474c2915663c698a.jpg",
+    "path": "dmghg.json",
+    "updateTime": "1796557101428",
+    "api": "1"
+  },
+  {
+    "name": "akianime",
+    "version": "1.0.0",
+    "icon": "https://www.akianime.cc/template/dsn2/static/img/icon.png",
+    "path": "akianime.json",
+    "updateTime": "1793631000885",
+    "api": "1"
+  },
+  {
+    "name": "月之祠",
+    "version": "1.0.0",
+    "icon": "https://www.moonci.com/template/conch/asset/img/favicon.png",
+    "path": "moonci.json",
+    "updateTime": "1793627162343",
     "api": "1"
   },
   {
@@ -14,6 +78,30 @@
     "path": "girigiri.json",
     "updateTime": "1792930715169",
     "api": "2"
+  },
+  {
+    "name": "嘀嗒影视",
+    "version": "1.0.0",
+    "icon": "https://www.didahd.xyz/template/mytheme/statics/img/favicon.ico",
+    "path": "didahd.json",
+    "updateTime": "1791327811606",
+    "api": "1"
+  },
+  {
+    "name": "MX动漫",
+    "version": "1.0.0",
+    "icon": "https://www.dcc3.com/favicon.ico",
+    "path": "mxdm.json",
+    "updateTime": "1791065388104",
+    "api": "1"
+  },
+  {
+    "name": "七色动漫",
+    "version": "1.0.4",
+    "icon": "https://www.7sefun.top//pc/img/favicon.ico",
+    "path": "7sefun.json",
+    "updateTime": "1791033941970",
+    "api": "1"
   },
   {
     "name": "萌道动漫",
@@ -62,93 +150,5 @@
     "path": "age.json",
     "updateTime": "1791033941970",
     "api": "1"
-  },
-  {
-    "name": "MX动漫",
-    "version": "1.0.0",
-    "icon": "https://www.dcc3.com/favicon.ico",
-    "path": "mxdm.json",
-    "updateTime": "1791065388104",
-    "api": "1"
-  },
-  {
-    "name": "嘀嗒影视",
-    "version": "1.0.0",
-    "icon": "https://www.didahd.xyz/template/mytheme/statics/img/favicon.ico",
-    "path": "didahd.json",
-    "updateTime": "1791327811606",
-    "api": "1"
-  },
-  {
-    "name": "路慢慢动漫",
-    "version": "1.0.1",
-    "icon": "https://www.lmm21.com/template/jable/statics/icon/favicon-32x32.png",
-    "path": "lmm.json",
-    "updateTime": "1796557101428",
-    "api": "1"
-  },
-  {
-    "name": "月之祠",
-    "version": "1.0.0",
-    "icon": "https://www.moonci.com/template/conch/asset/img/favicon.png",
-    "path": "moonci.json",
-    "updateTime": "1793627162343",
-    "api": "1"
-  },
-  {
-    "name": "akianime",
-    "version": "1.0.0",
-    "icon": "https://www.akianime.cc/template/dsn2/static/img/icon.png",
-    "path": "akianime.json",
-    "updateTime": "1793631000885",
-    "api": "1"
-  },
-  {
-    "name": "动漫共和国(应该只是个蹭热度的网站)",
-    "version": "1.0.4",
-    "icon": "https://dmghg1.com/upload/mxprocms/20260122-1/f24134dbcd82032b474c2915663c698a.jpg",
-    "path": "dmghg.json",
-    "updateTime": "1796557101428",
-    "api": "1"
-  },
-  {
-    "name": "Fantuan",
-    "version": "1.0.0",
-    "icon": "https://acgfta.com/static/icon/acgfantuan-icon-72.png",
-    "path": "fantuan.json",
-    "updateTime": "1797443776676",
-    "api": "1"
-  },
-  {
-    "name": "大米星球",
-    "version": "1.0.0",
-    "icon": "https://vpic.cms.qq.com/nj_vpic/3272248629/1738572385393158887/112429678912224247",
-    "path": "dmxq.json",
-    "updateTime": "1797619862981",
-    "api": "1"
-  },
-  {
-    "name": "NeoSekai",
-    "version": "1.0.0",
-    "icon": "https://wsrv.nl/?url=https%3A%2F%2Fneosek.ai%2Ficon.svg&output=png&w=128&h=128&fit=contain&bg=transparent",
-    "path": "neosek.json",
-    "updateTime": "1797619862981",
-    "api": "3"
-  },
-  {
-    "name": "次元城",
-    "version": "1.1.0",
-    "icon": "https://www.cycani.org/favicon.ico",
-    "path": "cyc.json",
-    "updateTime": "1797621221685",
-    "api": "2"
-  },
-  {
-    "name": "milimili",
-    "version": "1.0.0",
-    "icon": "https://milimili.moe/brand/favicon-128.png",
-    "path": "milimili.json",
-    "updateTime": "1797621221685",
-    "api": "2"
   }
 ]
