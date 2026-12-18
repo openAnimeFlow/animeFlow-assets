@@ -1,0 +1,14 @@
+{
+  "api": "1",
+  "version": "1.0.0",
+  "name": "大米星球",
+  "iconUrl": "https://vpic.cms.qq.com/nj_vpic/3272248629/1738572385393158887/112429678912224247",
+  "baseUrl": "https://www.dmxq30.com/",
+  "searchUrl": "https://www.dmxq30.com/vodsearch/-------------.html?wd={keyword}",
+  "searchList": "//*[@id='main-content']//div[@class='module-items module-card-items']/div",
+  "searchName": "/div[@class='module-card-item-info']/div[@class='module-card-item-title']/a",
+  "searchLink": "/div[@class='module-card-item-info']/div[@class='module-card-item-title']/a",
+  "lineNames": "//*[@id='y-playList']/div/span",
+  "lineList": "//*[@id='panel1']/div[@class='module-play-list']",
+  "episode": "/div/a"
+}
