@@ -1,5 +1,21 @@
 [
   {
+    "name": "量子资源网",
+    "version": "1.0.1",
+    "icon": "https://lzizy.net/favicon.ico",
+    "path": "lzizy.json",
+    "updateTime": "1797623631383",
+    "api": "2"
+  },
+  {
+    "name": "NeoSekai(需要梯子访问)",
+    "version": "1.0.1",
+    "icon": "https://wsrv.nl/?url=https%3A%2F%2Fneosek.ai%2Ficon.svg&output=png&w=128&h=128&fit=contain&bg=transparent",
+    "path": "neosek.json",
+    "updateTime": "1797623631383",
+    "api": "3"
+  },
+  {
     "name": "次元城",
     "version": "1.1.0",
     "icon": "https://www.cycani.org/favicon.ico",
@@ -22,14 +38,6 @@
     "path": "dmxq.json",
     "updateTime": "1797619862981",
     "api": "1"
-  },
-  {
-    "name": "NeoSekai",
-    "version": "1.0.0",
-    "icon": "https://wsrv.nl/?url=https%3A%2F%2Fneosek.ai%2Ficon.svg&output=png&w=128&h=128&fit=contain&bg=transparent",
-    "path": "neosek.json",
-    "updateTime": "1797619862981",
-    "api": "3"
   },
   {
     "name": "Fantuan",
