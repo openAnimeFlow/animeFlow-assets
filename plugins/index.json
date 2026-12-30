@@ -1,5 +1,13 @@
 [
   {
+    "name": "次元方舟动漫网",
+    "version": "1.0.0",
+    "icon": "https://hec-community-online.cdn.bcebos.com/COMMENT/98d18b1002eb5dd3dd1faf88162b7045/1781019621344.png",
+    "path": "cyfz.json",
+    "updateTime": "1798635701603",
+    "api": "4"
+  },
+  {
     "name": "xfdmnext",
     "version": "1.2.0",
     "icon": "https://next.xifanacg.com/favicon.ico",
@@ -22,22 +30,6 @@
     "path": "neosek.json",
     "updateTime": "1797623631383",
     "api": "3"
-  },
-  {
-    "name": "次元城",
-    "version": "1.1.0",
-    "icon": "https://www.cycani.org/favicon.ico",
-    "path": "cyc.json",
-    "updateTime": "1797621221685",
-    "api": "2"
-  },
-  {
-    "name": "milimili",
-    "version": "1.0.0",
-    "icon": "https://milimili.moe/brand/favicon-128.png",
-    "path": "milimili.json",
-    "updateTime": "1797621221685",
-    "api": "2"
   },
   {
     "name": "大米星球",
