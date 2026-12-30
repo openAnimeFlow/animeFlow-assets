@@ -1,6 +1,6 @@
 {
   "api": "2",
-  "version": "1.1",
+  "version": "1.2.0",
   "name": "xfdmnext",
   "iconUrl": "https://next.xifanacg.com/favicon.ico",
   "baseUrl": "https://next.xifanacg.com",
@@ -16,7 +16,7 @@
   "searchApiConfig": {
     "request": {
       "method": "POST",
-      "url": "https://api.xifanacg.com/rest/v1/rpc/search_animes",
+      "url": "https://rzmsnqblptbceicadbyd.galentwww.cn/rest/v1/rpc/search_animes",
       "headers": {
         "apikey": "sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
         "Authorization": "Bearer sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA"
@@ -35,7 +35,7 @@
   "chapterApiConfig": {
     "request": {
       "method": "POST",
-      "url": "https://api.xifanacg.com/rest/v1/rpc/get_anime_detail",
+      "url": "https://rzmsnqblptbceicadbyd.galentwww.cn/rest/v1/rpc/get_anime_detail",
       "headers": {
         "apikey": "sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA",
         "Authorization": "Bearer sb_publishable_OBIVAWACIX6lPXrO98_z24_HcsmalkA"
