@@ -1,5 +1,13 @@
 [
   {
+    "name": "xfdmnext",
+    "version": "1.1",
+    "icon": "https://next.xifanacg.com/favicon.ico",
+    "path": "xfdmnext.json",
+    "updateTime": "1798623003324",
+    "api": "2"
+  },
+  {
     "name": "量子资源网",
     "version": "1.0.1",
     "icon": "https://lzizy.net/favicon.ico",
