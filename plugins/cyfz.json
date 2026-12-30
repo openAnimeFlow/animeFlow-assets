@@ -1,0 +1,57 @@
+{
+  "api": "4",
+  "version": "1.0.0",
+  "name": "次元方舟动漫网",
+  "iconUrl": "https://hec-community-online.cdn.bcebos.com/COMMENT/98d18b1002eb5dd3dd1faf88162b7045/1781019621344.png",
+  "baseUrl": "https://www.cyfz.org",
+  "searchUrl": "",
+  "searchList": "",
+  "searchName": "",
+  "searchLink": "",
+  "lineNames": "",
+  "lineList": "",
+  "episode": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.cyfz.org/index.php/ajax/suggest",
+      "headers": {
+        "Accept": "application/json",
+        "Referer": "https://www.cyfz.org/"
+      },
+      "query": {
+        "mid": "1",
+        "wd": "{keyword}",
+        "limit": "30"
+      }
+    },
+    "listPath": "$.list[*]",
+    "namePath": "$.name",
+    "sourcePath": "$.id"
+  },
+  "chapterApiConfig": {
+    "request": {
+      "method": "GET",
+      "url": "https://www.cyfz.org/api.php/app/video_detail",
+      "headers": {
+        "Accept": "application/json",
+        "Referer": "https://www.cyfz.org/"
+      },
+      "query": {
+        "id": "{source}"
+      }
+    },
+    "format": "delimited",
+    "roadNamesPath": "$.data.vod_play_from",
+    "roadEpisodesPath": "$.data.vod_play_url",
+    "roadSeparator": "$$$",
+    "episodeSeparator": "#",
+    "fieldSeparator": "$",
+    "episodePage": {
+      "url": "https://www.cyfz.org/vodplay/{source}-{episodeNumber}-{roadNumber}.html",
+      "query": {}
+    }
+  }
+}
