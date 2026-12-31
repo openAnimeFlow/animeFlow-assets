@@ -1,5 +1,13 @@
 [
   {
+    "name": "扎口动漫",
+    "version": "1.0.0",
+    "icon": "https://zakoway.com/favicon.ico",
+    "path": "zakoway.json",
+    "updateTime": "1798691762058",
+    "api": "2"
+  },
+  {
     "name": "次元方舟动漫网",
     "version": "1.0.0",
     "icon": "https://hec-community-online.cdn.bcebos.com/COMMENT/98d18b1002eb5dd3dd1faf88162b7045/1781019621344.png",
